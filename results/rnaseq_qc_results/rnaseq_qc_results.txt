@@ -1,0 +1,55 @@
+RNA-Seq QC report
+-----------------------------------
+
+>>>>>>> Input
+
+    bam file = SRR1552444_k1_hisat2.sorted.bam
+    gff file = gencode.vM10.annotation.gtf
+    counting algorithm = uniquely-mapped-reads
+    protocol = non-strand-specific
+
+
+>>>>>>> Reads alignment
+
+    reads aligned  = 27.089.111
+    total alignments = 27.089.111
+    secondary alignments = 0
+    non-unique alignments = 0
+    aligned to genes  = 22.362.770
+    ambiguous alignments = 675.232
+    no feature assigned = 4.027.667
+    not aligned = 817.651
+    SSP estimation (fwd/rev) = 0,5 / 0,5
+
+
+>>>>>>> Reads genomic origin
+
+    exonic =  22.362.770 (84,74%)
+    intronic = 2.739.254 (10,38%)
+    intergenic = 1.288.413 (4,88%)
+    overlapping exon = 1.157.376 (4,39%)
+    rRNA = 0 (0%)
+
+
+>>>>>>> Transcript coverage profile
+
+    5' bias = 0,75
+    3' bias = 0,53
+    5'-3' bias = 1,23
+
+
+>>>>>>> Junction analysis
+
+    reads at junctions = 8.026.077
+
+    AGGT : 5,3%
+    ACCT : 5,01%
+    TCCT : 3,91%
+    AGGA : 3,66%
+    AGCT : 2,94%
+    GCCT : 2,67%
+    ATCT : 2,6%
+    AGAT : 2,37%
+    AGGC : 2,35%
+    CCCT : 2,17%
+    AGGG : 2,06%

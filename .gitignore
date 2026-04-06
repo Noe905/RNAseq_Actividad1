@@ -1,0 +1,13 @@
+*.bam
+*.sam
+*.fastq.gz
+*.fq.gz
+*.ht2
+*.zip
+*.gz
+
+data/GRCm38.primary_assembly.genome.fa
+data/gencode.vM10.annotation.gtf
+data/SRR1552444/
+results/rnaseq_qc_results/images_qualimapReport/
+
